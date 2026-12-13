@@ -1,13 +1,13 @@
-body {
-
-    background-color: black;
-}
-
 img {
     display: block;
     margin: auto;
     padding: 100px;
+    width: 30%;
 
+}
+
+body {
+    background-color: black;
 }
 
 video {
@@ -26,4 +26,15 @@ video {
         max-width: 120%;
         height: auto;
     }
+}
+
+
+
+.pocotrolo {
+        display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding: 10%;
 }
