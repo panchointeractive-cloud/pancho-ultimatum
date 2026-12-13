@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/tomorrow.css">
+</head>
+<body>
+
+    <main id="lair03">
+
+        <section id="laircorridor" class="scene">
+            <button onclick="changepage('lairdoor')"> </button>
+        </section>
+
+        <section id="lairdoor" class="scene" hidden>
+            <button onclick="changepage('laircarpet')"> </button>
+        </section>
+
+    </main>
+
+    <audio autoplay loop>
+        <source src="music/Lair.mp3">
+    </audio>
+
+    <script src="scripts/pncengine.js"></script>
+
+</body>
+
+</html>

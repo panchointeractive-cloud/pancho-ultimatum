@@ -1,0 +1,13 @@
+#laircorridor {
+    background-image: url(../images/lairzone/lair1.png);
+}
+
+#lairdoor {
+    background-image: url(../images/lairzone/lair2.png);
+}
+
+.scene {
+    background-repeat: no-repeat;
+    background-position: top left;
+    background-size: 1920px 1080px;
+}
