@@ -1,6 +1,6 @@
 body {
     background-image: url(../images/laminar.gif);
-    background-size: contain;
+    background-size: cover;
 }
 
 .chintao {
