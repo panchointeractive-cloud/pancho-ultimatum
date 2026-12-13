@@ -1,4 +1,13 @@
 body {
     background-image: url(../images/rosa.gif);
-    background-size: 120px
+    background-size: 120px;
+}
+
+.culorosa {
+    position: absolute;
+    top: 5%;
+    left: 85%;
+    width: 7%;
+    height: 5%;
+    pointer-events: none;
 }

@@ -4,13 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles/now.css">
-
-    <audio autoplay>
-        <source src="music/Untitled.mp3">
-    </audio>
 </head>
 
 <body>
+        <div class="rosas">
+        <a href="secreto.html" class="culorosa" id="rosaculo"> </a>
+    </div>
+
+    <audio autoplay>
+        <source src="music/Untitled.mp3" id="untitled">
+    </audio>
+
+    <script>
+        const sonido = document.getElementById("untitled");
+        const rosa = document.getElementById("rosaculo");
+
+        function anacarda() {
+            if (
+                sonido.currentTime >= 240 &&
+                document.fullscreenElement
+            ) {
+                rosa.style.pointerEvents = "auto";
+            } else {
+                rosa.style.pointerEvents = "none";
+            }
+        }
+
+        sonido.addEventListener("timeupdate", anacarda);
+        document.addEventListener("fullscreenchange", anacarda);
+    </script>
     
 </body>
 
