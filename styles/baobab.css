@@ -26,7 +26,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 15px;
+    gap: 10px;
 }
 
 
@@ -99,9 +99,8 @@ img {
 
     .pirulin {
         gap: 20px;
-        padding-top: px;
-        padding-left: 10px;
-        padding-right: 10px;
+        padding-left: 2px;
+        padding-right: 2px;
     }
 
     .pirulin > a:first-child,
@@ -115,12 +114,13 @@ img {
     }
 
     header {
-        padding-top: 1px;
+        padding-top: 5px;
         padding-bottom: 10px;
         background-size: 70% auto;
     }
 
     .lancelot {
+        padding-top: 5;
         width: 90%;
         height: auto;
     }

@@ -16,20 +16,6 @@ video {
     object-fit: cover;
 }
 
-@media (max-width: 600px) {
-    img {
-        object-fit: contain;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 46%;
-        max-width: 120%;
-        height: auto;
-    }
-}
-
-
-
 .pocotrolo {
         display: flex;
     align-items: center;
@@ -45,4 +31,16 @@ video {
     left: 28%;
     width: 7%;
     height: 5%;
+}
+
+@media (max-width: 600px) {
+    img {
+        object-fit: contain;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 46%;
+        max-width: 120%;
+        height: auto;
+    }
 }

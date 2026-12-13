@@ -11,3 +11,9 @@ body {
     height: 5%;
     pointer-events: none;
 }
+
+@media (max-width: 600px) {
+    body {
+        background-size: 65px;
+    }
+}

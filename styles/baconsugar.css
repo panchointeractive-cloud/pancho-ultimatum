@@ -1,6 +1,6 @@
 body {
     background-image: url(../images/laminar.gif);
-    background-size: cover;
+    background-size: contain;
 }
 
 .chintao {
@@ -8,4 +8,12 @@ body {
     height: auto;
     display: block;
     margin: auto;
+}
+
+@media (max-width: 600px) {
+    .chintao {
+        width: 360px;
+        object-fit: contain;
+        min-height: 15vh;
+    }
 }
