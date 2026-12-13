@@ -1,5 +1,6 @@
 #laircorridor {
     background-image: url(../images/lairzone/lair1.png);
+    background-size: cover;
 }
 
 #lairdoor {
@@ -7,7 +8,36 @@
 }
 
 .scene {
+    position: relative;
+    width: 1920px;
+    height: 1080px;
+
     background-repeat: no-repeat;
     background-position: top left;
     background-size: 1920px 1080px;
+}
+
+body {
+    background-color: black;
+}
+
+button {
+    position: absolute;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+
+.door {
+    background-color: transparent;
+    width: 230px;
+    height: 430px;
+    left: 81%;
+    top: 3%;
+}
+
+.back {
+    background-color: transparent;
+    width: 400px;
+    height: 1080px;
 }
