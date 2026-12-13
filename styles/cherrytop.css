@@ -1,0 +1,29 @@
+body {
+
+    background-color: black;
+}
+
+img {
+    display: block;
+    margin: auto;
+    padding: 100px;
+
+}
+
+video {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+@media (max-width: 600px) {
+    img {
+        object-fit: contain;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 46%;
+        max-width: 120%;
+        height: auto;
+    }
+}
