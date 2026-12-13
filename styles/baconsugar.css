@@ -1,0 +1,11 @@
+body {
+    background-image: url(../images/laminar.gif);
+    background-size: cover;
+}
+
+.chintao {
+    width: 800px;
+    height: auto;
+    display: block;
+    margin: auto;
+}

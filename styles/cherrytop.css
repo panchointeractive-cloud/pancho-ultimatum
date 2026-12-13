@@ -1,0 +1,17 @@
+body {
+
+    background-color: black;
+}
+
+img {
+    display: block;
+    margin: auto;
+    padding: 100px;
+
+}
+
+video {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}

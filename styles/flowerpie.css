@@ -1,0 +1,14 @@
+
+.trota {
+    display: block;
+    margin: auto;
+    width: 600px;
+    padding: 60px;
+
+}
+
+body {
+    background-image: url(../images/dandelions.gif);
+    background-size: cover;
+}
+
