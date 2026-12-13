@@ -38,3 +38,11 @@ video {
     padding-right: 30px;
     padding: 10%;
 }
+
+.tuelefanputamadre {
+    position: absolute;
+    top: 5%;
+    left: 28%;
+    width: 7%;
+    height: 5%;
+}
