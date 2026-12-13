@@ -5,8 +5,8 @@
 }
 
 .lancelot {
-
     width: 600px;
+    max-width: 100%;
     display: block;
     margin: auto;
 }
@@ -30,7 +30,6 @@
 }
 
 
-
 body {
     margin: auto;
     background-image: url(../images/Nebula.png)
@@ -42,7 +41,6 @@ header {
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
-    background-size: auto 30% 90%;
     padding-top: 10px;
     padding-bottom: 10px;
     
@@ -83,3 +81,53 @@ a {
     color: inherit;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Movil */
+
+@media (max-width: 600px) {
+
+    .bubusa,
+    .anti-bubusa{
+        width: 45px;
+        height: 45px;
+        object-fit: contain;
+    }
+
+    .pirulin {
+        gap: 20px;
+        padding-top: px;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .pirulin > a:first-child,
+    .pirulin > img.anti-bubusa {
+        flex: 0 0 45px;
+    }
+
+    .pirulin > a:nth-child(2) {
+        flex: 1;
+        min-width: 0;
+    }
+
+    header {
+        padding-top: 1px;
+        padding-bottom: 10px;
+        background-size: 70% auto;
+    }
+
+    .lancelot {
+        width: 90%;
+        height: auto;
+    }
+
+    .mortadela {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+}

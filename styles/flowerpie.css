@@ -12,3 +12,14 @@ body {
     background-size: cover;
 }
 
+@media (max-width: 600px) {
+    .trota {
+        width: 262px;
+        object-fit: contain;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+}
+
