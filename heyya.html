@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/cherrytop.css">
+</head>
+<body>
+
+    <img src="images/Pocoloco_Anime.webp" id="pocoloco">
+
+    <audio id="yoyoyo">
+
+        <source src="music/roblox-gravity-coil.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const imagen = document.getElementById("pocoloco");
+        const sonido = document.getElementById("yoyoyo");
+
+        imagen.addEventListener("click", function() {
+            sonido.currentTime = 0;
+            sonido.play();
+        });
+     </script>
+
+    <audio autoplay loop>
+        <source src="music/heya.mp3" type="audio/mp3">
+    </audio>
+
+</body>
+</html>
