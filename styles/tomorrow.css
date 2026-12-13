@@ -36,6 +36,14 @@ button {
     top: 3%;
 }
 
+.door2 {
+    background-color: transparent;
+    width: 430px;
+    height: 930px;
+    left: 40%;
+    top: 3%;
+}
+
 .back {
     background-color: transparent;
     width: 400px;

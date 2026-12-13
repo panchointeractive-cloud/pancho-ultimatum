@@ -1,3 +1,5 @@
+//sistema de páginas
+
 function changepage(page) {
 
     const scenes = document.querySelectorAll(".scene");
@@ -6,3 +8,8 @@ function changepage(page) {
         scene.hidden = scene.id !== page;
     });
 }
+
+//sistema de inventario
+
+let inventory = [];
+
