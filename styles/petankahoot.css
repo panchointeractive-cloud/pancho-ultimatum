@@ -1,0 +1,88 @@
+@font-face {
+    font-family: petanca;
+    src: url(../donpollofonts/petanca/linux-biolinum-g.ttf);
+}
+
+@keyframes petanca-movil {
+    from {
+        transform: translateX(0) rotate(0deg);
+    }
+
+    to {
+        transform: translateX(90vw) rotate(720deg);
+    }
+}
+
+.petanca-bola {
+    animation: petanca-movil 3s linear infinite alternate;
+    width: 100px;
+    height: auto;
+}
+
+body {
+    background-color: cadetblue;
+}
+
+nav {
+    background-color:darkslategrey;
+    margin: 0;
+}
+
+main {
+    background-color:burlywood;
+    margin: 10px;
+    border: 10px groove cornflowerblue;
+}
+
+main h1 {
+    padding-top: 0px;
+}
+
+main h2 {
+    text-decoration: none;
+    padding-top: 20px;
+}
+
+
+.petanca1  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 10px;
+}
+
+.petanca1 img {
+    width: 620px;
+    height: auto;
+    margin: auto;
+    border-color: aliceblue;
+    border-style: dotted;
+}
+
+
+
+.petanca2  {
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+}
+    h1 {
+    color: aliceblue;
+   font-family: petanca;
+   font-size: 40px ;
+   margin-bottom: 0px;
+}
+
+h2 {
+    color: aliceblue;
+    font-family: petanca;
+    margin-top: 0px;
+    text-decoration: underline;
+    font-size: 27px;
+}
+
+
+
+
+
+
