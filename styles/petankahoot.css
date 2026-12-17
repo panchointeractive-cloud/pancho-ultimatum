@@ -9,7 +9,7 @@
     }
 
     to {
-        transform: translateX(90vw) rotate(720deg);
+        transform: translateX(94vw) rotate(720deg);
     }
 }
 
@@ -54,7 +54,7 @@ main h2 {
 .petanca1 img {
     width: 620px;
     height: auto;
-    margin: auto;
+    margin: 20px;
     border-color: aliceblue;
     border-style: dotted;
 }
@@ -64,7 +64,6 @@ main h2 {
 .petanca2  {
     display: flex;
     flex-direction: column;
-    padding-left: 20px;
 }
     h1 {
     color: aliceblue;
