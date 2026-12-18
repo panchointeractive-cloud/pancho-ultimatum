@@ -80,7 +80,18 @@ h2 {
     font-size: 27px;
 }
 
+@media (max-width: 600px) {
 
+.petanca1 img {
+    width: 320px;
+}
+
+
+.petanca-bola {
+    width: 70px;
+}
+    
+}
 
 
 
