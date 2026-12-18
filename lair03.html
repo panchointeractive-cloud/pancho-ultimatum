@@ -18,9 +18,23 @@
         </section>
 
         <section id="lairdoor" class="scene" hidden>
-            <button onclick="changepage('laircarpet')"> </button>
-            <button class="door2" onclick="keyprobe()"> </button>
+            <button class="carpet" onclick="changepage('laircarpet')"> </button>
+            <button class="door2" onclick="keyprobe('door')"> </button>
             <button class="back" onclick="changepage('laircorridor')"> </button>
+        </section>
+
+        <section id="laircarpet" class="scene" hidden>
+            <button class="carpet2"  onclick="keyprobe('carpet2')"> </button>
+            <button class="back" onclick="changepage('lairdoor')"> </button>
+        </section>
+
+        <section id="laircarpet2" class="scene" hidden>
+            <button class="back" onclick="changepage('laircarpet')"> </button>
+            <button class="key" onclick="pickupItem('key'); changepage('laircarpet3')"> </button>
+        </section>
+
+        <section id="laircarpet3" class="scene" hidden>
+            <button class="back" onclick="changepage('laircarpet')"> </button>
         </section>
 
     </main>
@@ -31,7 +45,7 @@
 
     <script src="scripts/pncengine.js"></script>
 
-    <script src="scripts/doorprobe.js"></script>
+    <script src="scripts/laircore.js"></script>
 
 </body>
 

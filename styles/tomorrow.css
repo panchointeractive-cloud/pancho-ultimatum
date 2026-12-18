@@ -7,14 +7,28 @@
     background-image: url(../images/lairzone/lair2.png);
 }
 
+#laircarpet {
+    background-image: url(../images/lairzone/Lair-Carpet.png);
+}
+
+#laircarpet2 {
+    background-image: url(../images/lairzone/lair-key.png);
+}
+
+#laircarpet3 {
+    background-image: url(../images/lairzone/lair-carpet-empty.png);
+}
+
 .scene {
     position: relative;
-    width: 1920px;
-    height: 1080px;
+    width: 80%;
+    aspect-ratio: 16 / 9;
+
+    margin-inline: auto;
 
     background-repeat: no-repeat;
-    background-position: top left;
-    background-size: 1920px 1080px;
+    background-position: center;
+    background-size: 100% 100%;
 }
 
 body {
@@ -30,25 +44,51 @@ button {
 
 .door {
     background-color: transparent;
-    width: 230px;
-    height: 430px;
+    width: 12%;
+    height: 37%;
     left: 81%;
     top: 3%;
 }
 
 .door2 {
-    background-color: transparent;
-    width: 430px;
-    height: 930px;
+    background-color:transparent;
+    width: 23%;
+    height: 80%;
     left: 40%;
     top: 3%;
 }
 
 .back {
     background-color: transparent;
-    width: 300px;
-    height: 1060px;
+    width: 10%;
+    height: 100%;
+
 }   
+
+.carpet {
+    background-color: transparent;
+    width: 20%;
+    height: 10%;
+    left: 40%;
+    top: 90%;
+}
+
+.carpet2 {
+    background-color: transparent;
+    width: 63%;
+    height: 80%;
+    left: 19%;
+    top: 10%;
+}
+
+.key {
+    background-color: transparent;
+    width: 20%;
+    height: 40%;
+    left: 40%;
+    top: 30%;
+}
+
 
 #rotate-screen {
     display: none;
